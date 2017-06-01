@@ -1,1 +1,3 @@
 src/Installs/resources/views/welcome.blade.php
+config.bat
+node_modules
